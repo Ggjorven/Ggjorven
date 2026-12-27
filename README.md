@@ -51,5 +51,5 @@ I recently created my own organisation: [`VOD-Downloaders`](https://github.com/V
 
 ### My Stats
 
-[![Top Langs](https://github-readme-stats.vercel.app/api?username=ggjorven&show_icons=true&bg_color=00000000)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api?username=ggjorven&show_icons=true&bg_color=00000000)](https://github.com/anuraghazra/github-readme-stats)
 [![GitHub Streak](https://streak-stats.demolab.com/?user=ggjorven&layout=compact&theme=transparent)](https://git.io/streak-stats)
